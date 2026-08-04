@@ -1,0 +1,6 @@
+class Profile:
+  name = ("Ken Venarth Mangarin")
+  age = 20
+  address = ("San Isidro, Sta.Rita, Pampanga")
+  col = ("Blue")
+  print(f"My name is {name}, aged {age}, my address is {address}m and my fav color is {col}")
