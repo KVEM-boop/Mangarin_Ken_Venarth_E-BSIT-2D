@@ -1,0 +1,6 @@
+name = ("Ken Venarth Mangarin")
+age = 20
+weight = 216.82463
+tru = True
+
+print(f"Hello my name is {name} aged, {age}, My weight is {weight}, and that's all {tru}")
